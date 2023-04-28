@@ -6,7 +6,7 @@ let 이름2: string[] = ["kim", "park"];
 let 이름3: { name?: string } = { name: "kim" }; // name 속성은 옵션이에요
 ```
 
-# 다양한 타입 | 타입을 변수에 담아서 쓰는? |
+# 다양한 타입 | 타입을 변수에 담아서 쓰는? 
 
 - Union type
 
