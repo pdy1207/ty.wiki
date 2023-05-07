@@ -3,9 +3,6 @@
 - 비슷한 object 많이 만들일 있으면 class 만들어 쓰기!
 
 - object 뽑는 기계임
-
--
-
 ```
 function 기계(a, b) {
   this.q = a;
